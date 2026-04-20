@@ -1,0 +1,215 @@
+{
+  "personal": {
+    "name": "Abu Sayed",
+    "title": "Backend Engineer | Software Developer",
+    "tagline": "Building robust and scalable web applications.",
+    "bio": "I'm a Backend Engineer passionate about creating robust, scalable, and maintainable web applications. I specialize in Node.js, Python, and cloud technologies.",
+    "email": "rafsansayed132@gmail.com",
+    "resumeLink": "https://resume.abusayed.com"
+  },
+  "skills": {
+    "core_frontend": [
+      { "name": "React", "icon": "⚛️" },
+      { "name": "Next.js", "icon": "▲" },
+      { "name": "TypeScript", "icon": "TS" },
+      { "name": "Redux", "icon": "🟣" },
+      { "name": "Zustand", "icon": "🐻" },
+      { "name": "React Query", "icon": "🚀" },
+      { "name": "Apollo GraphQL", "icon": "🛰️" }
+    ],
+    "styling_ui": [
+      { "name": "Tailwind CSS", "icon": "🌊" },
+      { "name": "CSS3", "icon": "🎨" },
+      { "name": "SCSS", "icon": "💅" },
+      { "name": "Glassmorphism", "icon": "✨" },
+      { "name": "Responsive Design", "icon": "📱" }
+    ],
+    "animations": [
+      { "name": "Framer Motion", "icon": "🎭" },
+      { "name": "GSAP", "icon": "⚡" },
+      { "name": "CSS Animations", "icon": "🎬" },
+      { "name": "Lottie", "icon": "🎈" }
+    ],
+    "tools_workflow": [
+      { "name": "Git", "icon": "🌿" },
+      { "name": "Docker", "icon": "🐳" },
+      { "name": "Vite", "icon": "⚡" },
+      { "name": "Webpack", "icon": "📦" },
+      { "name": "Jira", "icon": "📋" },
+      { "name": "Figma", "icon": "🎨" }
+    ],
+    "ui_libraries": [
+      { "name": "Shadcn UI", "icon": "🔘" },
+      { "name": "Radix UI", "icon": "🔷" },
+      { "name": "MUI", "icon": "Ⓜ️" },
+      { "name": "Ant Design", "icon": "🐜" }
+    ],
+    "specialized": [
+      { "name": "Node.js", "icon": "🟢" },
+      { "name": "Python", "icon": "🐍" },
+      { "name": "PostgreSQL", "icon": "🐘" },
+      { "name": "MongoDB", "icon": "🍃" },
+      { "name": "AWS", "icon": "☁️" }
+    ],
+    "categories": [
+      {
+        "name": "Frontend Development",
+        "description": "Building modern, responsive web applications with React and Next.js"
+      },
+      {
+        "name": "UI & Design Systems",
+        "description": "Creating reusable component libraries and design systems"
+      },
+      {
+        "name": "Performance Optimization",
+        "description": "Optimizing web performance and ensuring fast load times"
+      },
+      {
+        "name": "Dashboard & CRM UIs",
+        "description": "Building complex dashboards and enterprise UI solutions"
+      },
+      {
+        "name": "Custom Developer Tools",
+        "description": "Creating tools that help developers work more efficiently"
+      },
+      {
+        "name": "Remote & Async Collaboration",
+        "description": "Excellent communication and collaboration across time zones"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "id": 1,
+      "company": "WebMakers LTD",
+      "position": "Senior Frontend Engineer",
+      "duration": "2022 - Present",
+      "description": "Leading frontend architecture and mentoring junior developers",
+      "responsibilities": [
+        "Architecture Planning",
+        "Code Review",
+        "Performance Optimization",
+        "Team Leadership"
+      ]
+    },
+    {
+      "id": 2,
+      "company": "Doplac CRM",
+      "position": "Frontend Developer",
+      "duration": "2020 - 2022",
+      "description": "Developed and maintained CRM dashboard interfaces",
+      "responsibilities": [
+        "Feature Development",
+        "Bug Fixes",
+        "Testing",
+        "Documentation"
+      ]
+    },
+    {
+      "id": 3,
+      "company": "GoatMoves Inc",
+      "position": "Junior Frontend Developer",
+      "duration": "2019 - 2020",
+      "description": "Started my career building responsive web applications",
+      "responsibilities": [
+        "Component Development",
+        "UI Implementation",
+        "Cross-browser Testing"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "ZenUI Library React",
+      "description": "ZenUI is a free, lightweight, customizable UI component library built with React",
+      "category": "own-products",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324ef6db?w=500&h=300&fit=crop",
+      "link": "https://zenui.abusayed.com",
+      "github": "https://github.com/abusayed/zenui"
+    },
+    {
+      "id": 2,
+      "title": "Readme Studio AI",
+      "description": "Readme Studio is an advanced AI that generates clean, structured, and professional README files",
+      "category": "own-products",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=300&fit=crop",
+      "link": "https://readmestudio.ai",
+      "github": "https://github.com/abusayed/readme-studio"
+    },
+    {
+      "id": 3,
+      "title": "MailEditor - Drag & Drop Email Editor",
+      "description": "Maileditor is a drag & drop email template editor designed to simplify email creation",
+      "category": "collaboration-work",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f70d504f0?w=500&h=300&fit=crop",
+      "link": "https://maileditor.app",
+      "github": "https://github.com/abusayed/maileditor"
+    },
+    {
+      "id": 4,
+      "title": "React Color Picker Package",
+      "description": "A lightweight, flexible React color picker built for modern UI systems",
+      "category": "own-products",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&h=300&fit=crop",
+      "link": "https://npmjs.com/package/react-color-picker",
+      "github": "https://github.com/abusayed/react-color-picker"
+    },
+    {
+      "id": 5,
+      "title": "React Hooks Package",
+      "description": "A collection of essential React hooks designed to simplify state, effects, and component logic",
+      "category": "own-products",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=300&fit=crop",
+      "link": "https://npmjs.com/package/react-hooks-pack",
+      "github": "https://github.com/abusayed/react-hooks"
+    },
+    {
+      "id": 6,
+      "title": "React Image Package",
+      "description": "Resize, crop, and preview - a composable image utility layer built for modern React apps",
+      "category": "own-products",
+      "image": "https://images.unsplash.com/photo-1552820728-8ac41f1ce891?w=500&h=300&fit=crop",
+      "link": "https://npmjs.com/package/react-image-utils",
+      "github": "https://github.com/abusayed/react-image"
+    },
+    {
+      "id": 7,
+      "title": "Sylheti Lang - an transpiler JS language",
+      "description": "Write Sylheti in a JavaScript-like syntax, a lightweight transpiler for regional language support",
+      "category": "own-products",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=300&fit=crop",
+      "link": "https://sylheti-lang.abusayed.com",
+      "github": "https://github.com/sayed132"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "author": "John Doe",
+      "company": "Tech Startup",
+      "text": "Sayed delivered exceptional frontend work that exceeded our expectations. Highly recommend!"
+    },
+    {
+      "id": 2,
+      "author": "Jane Smith",
+      "company": "Digital Agency",
+      "text": "Outstanding attention to detail and deep understanding of modern web development practices."
+    },
+    {
+      "id": 3,
+      "author": "Mike Johnson",
+      "company": "Enterprise Corp",
+      "text": "Professional, reliable, and consistently delivers high-quality code. A true asset to any team."
+    }
+  ],
+  "social": {
+    "github": "https://github.com/sayed132",
+    "linkedin": "https://linkedin.com/in/abusayed132",
+    "twitter": "https://x.com/ImSayed132",
+    "facebook": "https://facebook.com/abusayed132",
+    "youtube": "https://youtube.com/@rafsansayed345",
+    "freecodecamp": "https://freecodecamp.org/",
+    "instagram": "https://instagram.com/"
+  }
+}
